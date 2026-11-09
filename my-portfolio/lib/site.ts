@@ -11,7 +11,7 @@ export const SITE_URL = (fromEnv || "https://pauloaragaodev.com").replace(/\/+$/
  * Last real content change (sitemap lastmod, ProfilePage dateModified).
  * Bump it by hand when page content changes — not on every deploy, or Google stops trusting it.
  */
-export const CONTENT_UPDATED = "2026-11-06";
+export const CONTENT_UPDATED = "2026-11-09";
 
 export const NAME = "Paulo Roberto";
 export const EMAIL = "paulo.rob159@gmail.com";
@@ -34,7 +34,7 @@ export const PROJECT_URLS = {
 } as const;
 
 export const URLS = {
-  ifood: "https://www.ifood.com.br/",
+  ifood: "https://institucional.ifood.com.br/?utm_source=site_ifood",
   veloe: "https://veloe.com.br/",
   air: "https://aircompany.ai/pt/home/",
   ancar: "https://www.ancar.com.br/",

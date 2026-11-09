@@ -52,7 +52,7 @@ export function LuxCard({ d }: { d: Dict }) {
           <span className={s.play}>
             <GooglePlayIcon className={s.ico} />
             <span>
-              <T as="small" k="v3.soon" d={d} />
+              <T as="small" k="v3.beta" d={d} />
               <b>Google Play</b>
             </span>
           </span>
